@@ -10,9 +10,9 @@ Bunnyhop plugin for Left 4 Dead 2 with chat-based toggle, HUD feedback, and pers
 - Cookie-based state saving
 
 ## Installation
-1. Compile `rawrr_bhop.sp` using SourceMod compiler
+1. Compile `bhop.sp` using SourceMod compiler
 2. Place `.smx` file in `addons/sourcemod/plugins/`
-3. Restart server or use `sm plugins load rawrr_bhop`
+3. Restart server or use `sm plugins load bhop`
 
 ## Permissions
 Requires `ADMFLAG_GENERIC` to toggle bunnyhop.
